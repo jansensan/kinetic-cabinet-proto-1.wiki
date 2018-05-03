@@ -13,7 +13,7 @@ Follow these steps to start the prototype:
 
 1. Connect the ZX Gesture Sensor Box with a USB-B cable to the computer.
 2. Connect the prototype with a USB-B cable to the computer.
-3. Power the prototype with a 12v power supply.
+3. Power the prototype with a 12v power supply ([center positive polarity](https://en.wikipedia.org/wiki/Polarity_symbols)).
 4. Start the Processing program named zx_sensor_to_proto.pde on the computer. It is available for download at [https://github.com/jansensan/kinetic-cabinet-proto-1/blob/master/src/processing/zx_sensor_to_proto/zx_sensor_to_proto.pde](https://github.com/jansensan/kinetic-cabinet-proto-1/blob/master/src/processing/zx_sensor_to_proto/zx_sensor_to_proto.pde).
 5. Wave your hand over the ZX Gesture Sensor box to see the motor and gears turn. At the end of every day, ensure to disconnect every component and stop the software. Follow the steps anew when restarting the piece for display.
 
